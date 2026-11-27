@@ -1,0 +1,122 @@
+{
+  "experiments": [
+    {
+      "status": "completed",
+      "experiment_id": "sft-set2-keep10",
+      "n_examples": 8125,
+      "output_dir": "/vol/alpagasus-jev/checkpoints/sft-set2-keep10",
+      "wandb_project": "alpagasus-jev-sft",
+      "metrics": {
+        "train_runtime": 3824.8853,
+        "train_samples_per_second": 6.373,
+        "train_steps_per_second": 0.199,
+        "total_flos": 1.1953138602949018e+17,
+        "train_loss": 0.5523990095443926,
+        "entropy": 0.4776647898458665,
+        "mean_token_accuracy": 0.8687424852002051,
+        "num_tokens": 2568378.0,
+        "epoch": 3.0,
+        "warmup_steps": 22,
+        "total_steps_est": 759
+      }
+    },
+    {
+      "status": "completed",
+      "experiment_id": "sft-alpagasus-9k",
+      "n_examples": 9229,
+      "output_dir": "/vol/alpagasus-jev/checkpoints/sft-alpagasus-9k",
+      "wandb_project": "alpagasus-jev-sft",
+      "metrics": {
+        "train_runtime": 4285.0905,
+        "train_samples_per_second": 6.461,
+        "train_steps_per_second": 0.202,
+        "total_flos": 2.093847102471291e+17,
+        "train_loss": 0.7797127699494499,
+        "entropy": 0.7355342137003408,
+        "mean_token_accuracy": 0.7994475416766788,
+        "num_tokens": 4293432.0,
+        "epoch": 3.0,
+        "warmup_steps": 25,
+        "total_steps_est": 864
+      }
+    }
+  ],
+  "label_a": "sft-set2-keep10",
+  "label_b": "sft-alpagasus-9k",
+  "suites": [
+    {
+      "suite": "vicuna",
+      "wins": {
+        "sft-set2-keep10": 31,
+        "sft-alpagasus-9k": 25,
+        "tie": 24
+      },
+      "winning_score": {
+        "sft-set2-keep10": 1.075,
+        "sft-alpagasus-9k": 0.925
+      },
+      "n": 80
+    },
+    {
+      "suite": "koala",
+      "wins": {
+        "sft-set2-keep10": 11,
+        "sft-alpagasus-9k": 8,
+        "tie": 8
+      },
+      "winning_score": {
+        "sft-set2-keep10": 1.1111111111111112,
+        "sft-alpagasus-9k": 0.8888888888888888
+      },
+      "n": 27
+    },
+    {
+      "suite": "self-instruct",
+      "wins": {
+        "sft-set2-keep10": 7,
+        "sft-alpagasus-9k": 8,
+        "tie": 12
+      },
+      "winning_score": {
+        "sft-set2-keep10": 0.962962962962963,
+        "sft-alpagasus-9k": 1.037037037037037
+      },
+      "n": 27
+    },
+    {
+      "suite": "wizardlm",
+      "wins": {
+        "sft-set2-keep10": 8,
+        "sft-alpagasus-9k": 9,
+        "tie": 9
+      },
+      "winning_score": {
+        "sft-set2-keep10": 0.9615384615384616,
+        "sft-alpagasus-9k": 1.0384615384615385
+      },
+      "n": 26
+    }
+  ],
+  "aggregate": {
+    "wins": {
+      "sft-set2-keep10": 57,
+      "sft-alpagasus-9k": 50,
+      "tie": 53
+    },
+    "n": 160,
+    "winning_score": {
+      "sft-set2-keep10": 1.04375,
+      "sft-alpagasus-9k": 0.95625
+    }
+  },
+  "config": {
+    "judge_model": "gpt-4o",
+    "judge_backend": "openai",
+    "position_swap": true,
+    "base_model": "NousResearch/Llama-2-7b-hf",
+    "eval_suites": {
+      "vicuna": "FastChat Vicuna bench (80, pinned)",
+      "koala/self-instruct/wizardlm": "MT-bench first turns partitioned (pinned)"
+    }
+  }
+}

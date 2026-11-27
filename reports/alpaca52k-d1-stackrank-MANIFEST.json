@@ -1,0 +1,64 @@
+{
+  "model": "d1",
+  "backend": "mock",
+  "dataset": "tatsu-lab/alpaca",
+  "n_total": 52002,
+  "batch_size": 64,
+  "seed": 42,
+  "keep_sizes": [
+    8,
+    10,
+    16,
+    32
+  ],
+  "sets": {
+    "set1_keep8": {
+      "set_name": "set1_keep8",
+      "keep_per_batch": 8,
+      "batch_size": 64,
+      "n_batches": 813,
+      "n_kept": 6500,
+      "n_discarded": 45502,
+      "kept_fraction": 0.12499519249259644,
+      "mean_kept_probability": 0.9771044671862046,
+      "mean_discarded_probability": 0.8218279863230982,
+      "model": "d1"
+    },
+    "set2_keep10": {
+      "set_name": "set2_keep10",
+      "keep_per_batch": 10,
+      "batch_size": 64,
+      "n_batches": 813,
+      "n_kept": 8125,
+      "n_discarded": 43877,
+      "kept_fraction": 0.15624399061574554,
+      "mean_kept_probability": 0.9753188447898145,
+      "mean_discarded_probability": 0.8164079234329308,
+      "model": "d1"
+    },
+    "set3_keep16": {
+      "set_name": "set3_keep16",
+      "keep_per_batch": 16,
+      "batch_size": 64,
+      "n_batches": 813,
+      "n_kept": 13000,
+      "n_discarded": 39002,
+      "kept_fraction": 0.24999038498519288,
+      "mean_kept_probability": 0.9700038745039987,
+      "mean_discarded_probability": 0.7983166427832409,
+      "model": "d1"
+    },
+    "set4_keep32": {
+      "set_name": "set4_keep32",
+      "keep_per_batch": 32,
+      "batch_size": 64,
+      "n_batches": 813,
+      "n_kept": 26001,
+      "n_discarded": 26001,
+      "kept_fraction": 0.5,
+      "mean_kept_probability": 0.9531181477111879,
+      "mean_discarded_probability": 0.7293554521651224,
+      "model": "d1"
+    }
+  }
+}

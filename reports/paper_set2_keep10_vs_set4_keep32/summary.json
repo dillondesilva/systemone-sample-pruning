@@ -1,0 +1,56 @@
+{
+  "label_a": "sft-set2-keep10",
+  "label_b": "sft-set4-keep32",
+  "suites": [
+    {
+      "suite": "koala_alpagasus",
+      "wins": {
+        "sft-set2-keep10": 54,
+        "sft-set4-keep32": 61,
+        "tie": 65
+      },
+      "winning_score": {
+        "sft-set2-keep10": 0.9611111111111111,
+        "sft-set4-keep32": 1.038888888888889
+      },
+      "n": 180
+    },
+    {
+      "suite": "wizardlm_alpagasus",
+      "wins": {
+        "sft-set2-keep10": 72,
+        "sft-set4-keep32": 72,
+        "tie": 74
+      },
+      "winning_score": {
+        "sft-set2-keep10": 1.0,
+        "sft-set4-keep32": 1.0
+      },
+      "n": 218
+    }
+  ],
+  "aggregate": {
+    "wins": {
+      "sft-set2-keep10": 126,
+      "sft-set4-keep32": 133,
+      "tie": 139
+    },
+    "n": 398,
+    "winning_score": {
+      "sft-set2-keep10": 0.9824120603015075,
+      "sft-set4-keep32": 1.0175879396984924
+    }
+  },
+  "config": {
+    "judge_model": "gpt-4o",
+    "judge_backend": "openai",
+    "position_swap": true,
+    "base_model": "NousResearch/Llama-2-7b-hf",
+    "judge_temperature": 0.0,
+    "source_generations": "reports/_generations_paper",
+    "eval_suites": {
+      "koala_alpagasus": "AlpaGasus paper Koala-180",
+      "wizardlm_alpagasus": "AlpaGasus paper WizardLM-218"
+    }
+  }
+}

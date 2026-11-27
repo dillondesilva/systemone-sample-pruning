@@ -1,0 +1,18 @@
+{
+  "name": "alpagasus_accuracy_noul",
+  "description": "AlpaGasus accuracy dimension expressed as a JEV noul question.",
+  "question": {
+    "type": "noul",
+    "instructions": "Is this AI assistant response high-quality with respect to accuracy for the given instruction and input?",
+    "criteria": {
+      "true": "The response correctly and completely addresses the instruction and input. Facts are accurate, the answer is on-topic, and the quality would be useful for instruction fine-tuning.",
+      "false": "The response is inaccurate, irrelevant, incomplete, contradictory, or otherwise low quality. It would harm instruction fine-tuning if kept."
+    }
+  },
+  "threshold": 0.5,
+  "paper_analogue": {
+    "alpagasus_scale": "0-5",
+    "alpagasus_threshold": 4.5,
+    "mapping_note": "JEV returns a calibrated yes-probability instead of a 0-5 score. Start at 0.5 and tune from the score histogram like AlpaGasus did for 4.5."
+  }
+}

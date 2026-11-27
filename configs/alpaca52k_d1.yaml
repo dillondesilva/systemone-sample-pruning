@@ -1,0 +1,44 @@
+# Full Alpaca-52k curation with Liquid AI d1 (not d1-omni) via Ollama /v1/systemone.
+# One scoring pass → stack-rank subsets (keep 8 / 10 / 16 / 32 per batch of 64).
+run_name: alpaca52k-d1-stackrank
+output_dir: data/outputs
+create_random_control: true
+
+jev:
+  backend: ollama
+  ollama_host: http://127.0.0.1:11434
+  ollama_model: d1
+  ollama_endpoint: /v1/systemone
+  selection_mode: stack_rank
+  batch_size: 64
+  keep_per_batch: 16
+  threshold: 0.5
+  max_state_chars: 8000
+  max_retries: 4
+  timeout_s: 180.0
+  concurrency: 8
+  dimension: accuracy
+
+data:
+  dataset: tatsu-lab/alpaca
+  split: train
+  limit: null
+  seed: 42
+  fixture_path: null
+
+train:
+  model_name_or_path: meta-llama/Llama-2-7b-hf
+  smoke_model_name_or_path: sshleifer/tiny-gpt2
+  num_train_epochs: 3
+  per_device_train_batch_size: 4
+  gradient_accumulation_steps: 8
+  learning_rate: 2.0e-5
+  output_dir: data/outputs/checkpoints
+
+eval:
+  judge_model: openai/gpt-4o
+  suites:
+    - vicuna
+    - koala
+    - self-instruct
+    - wizardlm

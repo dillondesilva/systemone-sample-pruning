@@ -1,0 +1,60 @@
+{
+  "models": [
+    "sft-set2-keep10",
+    "sft-set4-keep32",
+    "sft-alpaca-full-52k"
+  ],
+  "pairs": [
+    {
+      "slug": "set4_keep32_vs_alpaca_full_52k",
+      "label_a": "sft-set4-keep32",
+      "label_b": "sft-alpaca-full-52k",
+      "aggregate": {
+        "wins": {
+          "sft-set4-keep32": 55,
+          "sft-alpaca-full-52k": 45,
+          "tie": 60
+        },
+        "n": 160,
+        "winning_score": {
+          "sft-set4-keep32": 1.0625,
+          "sft-alpaca-full-52k": 0.9375
+        }
+      }
+    },
+    {
+      "slug": "set2_keep10_vs_alpaca_full_52k",
+      "label_a": "sft-set2-keep10",
+      "label_b": "sft-alpaca-full-52k",
+      "aggregate": {
+        "wins": {
+          "sft-set2-keep10": 51,
+          "sft-alpaca-full-52k": 54,
+          "tie": 55
+        },
+        "n": 160,
+        "winning_score": {
+          "sft-set2-keep10": 0.98125,
+          "sft-alpaca-full-52k": 1.01875
+        }
+      }
+    },
+    {
+      "slug": "set2_keep10_vs_set4_keep32",
+      "label_a": "sft-set2-keep10",
+      "label_b": "sft-set4-keep32",
+      "aggregate": {
+        "wins": {
+          "sft-set2-keep10": 46,
+          "sft-set4-keep32": 50,
+          "tie": 64
+        },
+        "n": 160,
+        "winning_score": {
+          "sft-set2-keep10": 0.975,
+          "sft-set4-keep32": 1.025
+        }
+      }
+    }
+  ]
+}

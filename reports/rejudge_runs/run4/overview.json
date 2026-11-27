@@ -1,0 +1,62 @@
+{
+  "run_id": 4,
+  "judge_temperature": 0.7,
+  "models": [
+    "sft-set2-keep10",
+    "sft-set4-keep32",
+    "sft-alpaca-full-52k"
+  ],
+  "pairs": [
+    {
+      "slug": "set4_keep32_vs_alpaca_full_52k",
+      "label_a": "sft-set4-keep32",
+      "label_b": "sft-alpaca-full-52k",
+      "aggregate": {
+        "wins": {
+          "sft-set4-keep32": 63,
+          "sft-alpaca-full-52k": 47,
+          "tie": 50
+        },
+        "n": 160,
+        "winning_score": {
+          "sft-set4-keep32": 1.1,
+          "sft-alpaca-full-52k": 0.9
+        }
+      }
+    },
+    {
+      "slug": "set2_keep10_vs_alpaca_full_52k",
+      "label_a": "sft-set2-keep10",
+      "label_b": "sft-alpaca-full-52k",
+      "aggregate": {
+        "wins": {
+          "sft-set2-keep10": 51,
+          "sft-alpaca-full-52k": 54,
+          "tie": 55
+        },
+        "n": 160,
+        "winning_score": {
+          "sft-set2-keep10": 0.98125,
+          "sft-alpaca-full-52k": 1.01875
+        }
+      }
+    },
+    {
+      "slug": "set2_keep10_vs_set4_keep32",
+      "label_a": "sft-set2-keep10",
+      "label_b": "sft-set4-keep32",
+      "aggregate": {
+        "wins": {
+          "sft-set2-keep10": 53,
+          "sft-set4-keep32": 51,
+          "tie": 56
+        },
+        "n": 160,
+        "winning_score": {
+          "sft-set2-keep10": 1.0125,
+          "sft-set4-keep32": 0.9875
+        }
+      }
+    }
+  ]
+}

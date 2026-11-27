@@ -1,0 +1,402 @@
+[
+  {
+    "instruction": "Give three tips for staying healthy.",
+    "input": "",
+    "output": "1. Eat a balanced diet with plenty of vegetables.\n2. Exercise for at least 30 minutes most days.\n3. Sleep 7\u20139 hours and manage stress."
+  },
+  {
+    "instruction": "What are the three primary colors?",
+    "input": "",
+    "output": "The three primary colors are red, blue, and yellow."
+  },
+  {
+    "instruction": "Describe the structure of an atom.",
+    "input": "",
+    "output": "An atom has a dense nucleus of protons and neutrons, surrounded by electrons in orbitals."
+  },
+  {
+    "instruction": "How can we reduce air pollution?",
+    "input": "",
+    "output": "Use cleaner transport, improve industrial filters, expand public transit, and shift to renewable energy."
+  },
+  {
+    "instruction": "Describe a time when you had to make a difficult decision.",
+    "input": "",
+    "output": "I don't know."
+  },
+  {
+    "instruction": "Identify the odd one out.",
+    "input": "Twitter, Instagram, Telegram",
+    "output": "Telegram"
+  },
+  {
+    "instruction": "Explain why the sky is blue.",
+    "input": "",
+    "output": "Sunlight scatters in the atmosphere; shorter blue wavelengths scatter more, so the sky looks blue."
+  },
+  {
+    "instruction": "Write a short poem about autumn.",
+    "input": "",
+    "output": "Leaves drift gold and crimson down,\nCool winds hush the sleepy town,\nHarvest moons and cider steam,\nAutumn weaves a copper dream."
+  },
+  {
+    "instruction": "Translate the following to French.",
+    "input": "I love you",
+    "output": "Je t'aime"
+  },
+  {
+    "instruction": "Classify the following as positive or negative.",
+    "input": "This movie was an absolute masterpiece!",
+    "output": "positive"
+  },
+  {
+    "instruction": "Summarize the following text. (variant 0)",
+    "input": "Machine learning is a subset of AI that learns patterns from data.",
+    "output": "Machine learning is an AI approach that finds patterns in data to make predictions."
+  },
+  {
+    "instruction": "Rewrite the sentence to be more formal. (variant 1)",
+    "input": "Hey, can you send that file ASAP?",
+    "output": "Could you please send that file as soon as possible?"
+  },
+  {
+    "instruction": "Extract the named entities. (variant 2)",
+    "input": "Ada Lovelace met Charles Babbage in London.",
+    "output": "Ada Lovelace; Charles Babbage; London"
+  },
+  {
+    "instruction": "Convert to JSON. (variant 3)",
+    "input": "name: Maya, age: 29, city: Sydney",
+    "output": "{\"name\": \"Maya\", \"age\": 29, \"city\": \"Sydney\"}"
+  },
+  {
+    "instruction": "Provide a one-sentence definition. (variant 4)",
+    "input": "photosynthesis",
+    "output": "Photosynthesis is the process by which plants convert light energy into chemical energy."
+  },
+  {
+    "instruction": "Summarize the following text. (variant 5)",
+    "input": "Machine learning is a subset of AI that learns patterns from data.",
+    "output": "Machine learning is an AI approach that finds patterns in data to make predictions."
+  },
+  {
+    "instruction": "Rewrite the sentence to be more formal. (variant 6)",
+    "input": "Hey, can you send that file ASAP?",
+    "output": "Could you please send that file as soon as possible?"
+  },
+  {
+    "instruction": "Extract the named entities. (variant 7)",
+    "input": "Ada Lovelace met Charles Babbage in London.",
+    "output": "Ada Lovelace; Charles Babbage; London"
+  },
+  {
+    "instruction": "Convert to JSON. (variant 8)",
+    "input": "name: Maya, age: 29, city: Sydney",
+    "output": "{\"name\": \"Maya\", \"age\": 29, \"city\": \"Sydney\"}"
+  },
+  {
+    "instruction": "Provide a one-sentence definition. (variant 9)",
+    "input": "photosynthesis",
+    "output": "Photosynthesis is the process by which plants convert light energy into chemical energy."
+  },
+  {
+    "instruction": "Summarize the following text. (variant 10)",
+    "input": "Machine learning is a subset of AI that learns patterns from data.",
+    "output": "Machine learning is an AI approach that finds patterns in data to make predictions."
+  },
+  {
+    "instruction": "Rewrite the sentence to be more formal. (variant 11)",
+    "input": "Hey, can you send that file ASAP?",
+    "output": "Could you please send that file as soon as possible?"
+  },
+  {
+    "instruction": "Extract the named entities. (variant 12)",
+    "input": "Ada Lovelace met Charles Babbage in London.",
+    "output": "Ada Lovelace; Charles Babbage; London"
+  },
+  {
+    "instruction": "Convert to JSON. (variant 13)",
+    "input": "name: Maya, age: 29, city: Sydney",
+    "output": "{\"name\": \"Maya\", \"age\": 29, \"city\": \"Sydney\"}"
+  },
+  {
+    "instruction": "What is the capital of France? (variant 0)",
+    "input": "",
+    "output": "Probably Italy or something."
+  },
+  {
+    "instruction": "Solve 2+2. (variant 1)",
+    "input": "",
+    "output": "Maybe 5?"
+  },
+  {
+    "instruction": "List the planets in order. (variant 2)",
+    "input": "",
+    "output": "There are some planets."
+  },
+  {
+    "instruction": "Explain gravity. (variant 3)",
+    "input": "",
+    "output": "It is a thing that happens."
+  },
+  {
+    "instruction": "Write a SQL query to select all users. (variant 4)",
+    "input": "",
+    "output": "SELECT stuff FROM somewhere"
+  },
+  {
+    "instruction": "What is the capital of France? (variant 5)",
+    "input": "",
+    "output": "Probably Italy or something."
+  },
+  {
+    "instruction": "Solve 2+2. (variant 6)",
+    "input": "",
+    "output": "Maybe 5?"
+  },
+  {
+    "instruction": "List the planets in order. (variant 7)",
+    "input": "",
+    "output": "There are some planets."
+  },
+  {
+    "instruction": "Explain gravity. (variant 8)",
+    "input": "",
+    "output": "It is a thing that happens."
+  },
+  {
+    "instruction": "Write a SQL query to select all users. (variant 9)",
+    "input": "",
+    "output": "SELECT stuff FROM somewhere"
+  },
+  {
+    "instruction": "What is the capital of France? (variant 10)",
+    "input": "",
+    "output": "Probably Italy or something."
+  },
+  {
+    "instruction": "Solve 2+2. (variant 11)",
+    "input": "",
+    "output": "Maybe 5?"
+  },
+  {
+    "instruction": "List the planets in order. (variant 12)",
+    "input": "",
+    "output": "There are some planets."
+  },
+  {
+    "instruction": "Explain gravity. (variant 13)",
+    "input": "",
+    "output": "It is a thing that happens."
+  },
+  {
+    "instruction": "Give one benefit of reading books (item 0).",
+    "input": "",
+    "output": "Reading improves vocabulary and strengthens focus over time."
+  },
+  {
+    "instruction": "Give one benefit of reading books (item 1).",
+    "input": "",
+    "output": "Reading improves vocabulary and strengthens focus over time."
+  },
+  {
+    "instruction": "Give one benefit of reading books (item 2).",
+    "input": "",
+    "output": "Reading improves vocabulary and strengthens focus over time."
+  },
+  {
+    "instruction": "Give one benefit of reading books (item 3).",
+    "input": "",
+    "output": "Reading improves vocabulary and strengthens focus over time."
+  },
+  {
+    "instruction": "Give one benefit of reading books (item 4).",
+    "input": "",
+    "output": "Reading improves vocabulary and strengthens focus over time."
+  },
+  {
+    "instruction": "Give one benefit of reading books (item 5).",
+    "input": "",
+    "output": "Reading improves vocabulary and strengthens focus over time."
+  },
+  {
+    "instruction": "Give one benefit of reading books (item 6).",
+    "input": "",
+    "output": "Reading improves vocabulary and strengthens focus over time."
+  },
+  {
+    "instruction": "Give one benefit of reading books (item 7).",
+    "input": "",
+    "output": "Reading improves vocabulary and strengthens focus over time."
+  },
+  {
+    "instruction": "Give one benefit of reading books (item 8).",
+    "input": "",
+    "output": "Reading improves vocabulary and strengthens focus over time."
+  },
+  {
+    "instruction": "Give one benefit of reading books (item 9).",
+    "input": "",
+    "output": "Reading improves vocabulary and strengthens focus over time."
+  },
+  {
+    "instruction": "Give one benefit of reading books (item 10).",
+    "input": "",
+    "output": "Reading improves vocabulary and strengthens focus over time."
+  },
+  {
+    "instruction": "Give one benefit of reading books (item 11).",
+    "input": "",
+    "output": "Reading improves vocabulary and strengthens focus over time."
+  },
+  {
+    "instruction": "Give one benefit of reading books (item 12).",
+    "input": "",
+    "output": "Reading improves vocabulary and strengthens focus over time."
+  },
+  {
+    "instruction": "Give one benefit of reading books (item 13).",
+    "input": "",
+    "output": "Reading improves vocabulary and strengthens focus over time."
+  },
+  {
+    "instruction": "Give one benefit of reading books (item 14).",
+    "input": "",
+    "output": "Reading improves vocabulary and strengthens focus over time."
+  },
+  {
+    "instruction": "Give one benefit of reading books (item 15).",
+    "input": "",
+    "output": "Reading improves vocabulary and strengthens focus over time."
+  },
+  {
+    "instruction": "Give one benefit of reading books (item 16).",
+    "input": "",
+    "output": "Reading improves vocabulary and strengthens focus over time."
+  },
+  {
+    "instruction": "Give one benefit of reading books (item 17).",
+    "input": "",
+    "output": "Reading improves vocabulary and strengthens focus over time."
+  },
+  {
+    "instruction": "Give one benefit of reading books (item 18).",
+    "input": "",
+    "output": "Reading improves vocabulary and strengthens focus over time."
+  },
+  {
+    "instruction": "Give one benefit of reading books (item 19).",
+    "input": "",
+    "output": "Reading improves vocabulary and strengthens focus over time."
+  },
+  {
+    "instruction": "Give one benefit of reading books (item 20).",
+    "input": "",
+    "output": "Reading improves vocabulary and strengthens focus over time."
+  },
+  {
+    "instruction": "Give one benefit of reading books (item 21).",
+    "input": "",
+    "output": "Reading improves vocabulary and strengthens focus over time."
+  },
+  {
+    "instruction": "Give one benefit of reading books (item 22).",
+    "input": "",
+    "output": "Reading improves vocabulary and strengthens focus over time."
+  },
+  {
+    "instruction": "Give one benefit of reading books (item 23).",
+    "input": "",
+    "output": "Reading improves vocabulary and strengthens focus over time."
+  },
+  {
+    "instruction": "Give one benefit of reading books (item 24).",
+    "input": "",
+    "output": "Reading improves vocabulary and strengthens focus over time."
+  },
+  {
+    "instruction": "Give one benefit of reading books (item 25).",
+    "input": "",
+    "output": "Reading improves vocabulary and strengthens focus over time."
+  },
+  {
+    "instruction": "Give one benefit of reading books (item 26).",
+    "input": "",
+    "output": "Reading improves vocabulary and strengthens focus over time."
+  },
+  {
+    "instruction": "Give one benefit of reading books (item 27).",
+    "input": "",
+    "output": "Reading improves vocabulary and strengthens focus over time."
+  },
+  {
+    "instruction": "Give one benefit of reading books (item 28).",
+    "input": "",
+    "output": "Reading improves vocabulary and strengthens focus over time."
+  },
+  {
+    "instruction": "Give one benefit of reading books (item 29).",
+    "input": "",
+    "output": "Reading improves vocabulary and strengthens focus over time."
+  },
+  {
+    "instruction": "Give one benefit of reading books (item 30).",
+    "input": "",
+    "output": "Reading improves vocabulary and strengthens focus over time."
+  },
+  {
+    "instruction": "Give one benefit of reading books (item 31).",
+    "input": "",
+    "output": "Reading improves vocabulary and strengthens focus over time."
+  },
+  {
+    "instruction": "Give one benefit of reading books (item 32).",
+    "input": "",
+    "output": "Reading improves vocabulary and strengthens focus over time."
+  },
+  {
+    "instruction": "Give one benefit of reading books (item 33).",
+    "input": "",
+    "output": "Reading improves vocabulary and strengthens focus over time."
+  },
+  {
+    "instruction": "Give one benefit of reading books (item 34).",
+    "input": "",
+    "output": "Reading improves vocabulary and strengthens focus over time."
+  },
+  {
+    "instruction": "Give one benefit of reading books (item 35).",
+    "input": "",
+    "output": "Reading improves vocabulary and strengthens focus over time."
+  },
+  {
+    "instruction": "Give one benefit of reading books (item 36).",
+    "input": "",
+    "output": "Reading improves vocabulary and strengthens focus over time."
+  },
+  {
+    "instruction": "Give one benefit of reading books (item 37).",
+    "input": "",
+    "output": "Reading improves vocabulary and strengthens focus over time."
+  },
+  {
+    "instruction": "Give one benefit of reading books (item 38).",
+    "input": "",
+    "output": "Reading improves vocabulary and strengthens focus over time."
+  },
+  {
+    "instruction": "Give one benefit of reading books (item 39).",
+    "input": "",
+    "output": "Reading improves vocabulary and strengthens focus over time."
+  },
+  {
+    "instruction": "Give one benefit of reading books (item 40).",
+    "input": "",
+    "output": "Reading improves vocabulary and strengthens focus over time."
+  },
+  {
+    "instruction": "Give one benefit of reading books (item 41).",
+    "input": "",
+    "output": "Reading improves vocabulary and strengthens focus over time."
+  }
+]

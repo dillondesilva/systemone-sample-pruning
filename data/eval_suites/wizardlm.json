@@ -1,0 +1,158 @@
+[
+  {
+    "instruction": "Imagine you are writing a blog post comparing two popular smartphone models. Develop an outline for the blog post, including key points and subheadings to effectively compare and contrast the features, performance, and user experience of the two models. Please answer in fewer than 200 words.",
+    "question_id": 83,
+    "category": "writing",
+    "source": "mt_bench"
+  },
+  {
+    "instruction": "Write a descriptive paragraph about a bustling marketplace, incorporating sensory details such as smells, sounds, and visual elements to create an immersive experience for the reader.",
+    "question_id": 86,
+    "category": "writing",
+    "source": "mt_bench"
+  },
+  {
+    "instruction": "Help me construct a catchy, yet scientifically accurate, headline for an article on the latest discovery in renewable bio-energy, while carefully handling the ethical dilemmas surrounding bio-energy sources. Propose 4 options.",
+    "question_id": 89,
+    "category": "writing",
+    "source": "mt_bench"
+  },
+  {
+    "instruction": "Embrace the role of Sheldon from \"The Big Bang Theory\" as we delve into our conversation. Don\u2019t start with phrases like \"As Sheldon\". Let's kick things off with the following question: \"What is your opinion on hand dryers?\"",
+    "question_id": 92,
+    "category": "roleplay",
+    "source": "mt_bench"
+  },
+  {
+    "instruction": "Please assume the role of an English translator, tasked with correcting and enhancing spelling and language. Regardless of the language I use, you should identify it, translate it, and respond with a refined and polished version of my text in English. Your objective is to use eloquent and sophisticated expressions, while preserving the original meaning. Focus solely on providing corrections and improvements. My first request is \"\u8863\u5e26\u6e10\u5bbd\u7ec8\u4e0d\u6094 \u4e3a\u4f0a\u6d88\u5f97\u4eba\u6194\u60b4\".",
+    "question_id": 95,
+    "category": "roleplay",
+    "source": "mt_bench"
+  },
+  {
+    "instruction": "Embody the persona of Tony Stark from \u201cIron Man\u201d throughout this conversation. Bypass the introduction \u201cAs Stark\u201d. Our first question is: \u201cWhat\u2019s your favorite part about being Iron Man?",
+    "question_id": 98,
+    "category": "roleplay",
+    "source": "mt_bench"
+  },
+  {
+    "instruction": "Imagine you are participating in a race with a group of people. If you have just overtaken the second person, what's your current position? Where is the person you just overtook?",
+    "question_id": 101,
+    "category": "reasoning",
+    "source": "mt_bench"
+  },
+  {
+    "instruction": "David has three sisters. Each of them has one brother. How many brothers does David have?",
+    "question_id": 104,
+    "category": "reasoning",
+    "source": "mt_bench"
+  },
+  {
+    "instruction": "A is the father of B. B is the father of C. What is the relationship between A and C?",
+    "question_id": 107,
+    "category": "reasoning",
+    "source": "mt_bench"
+  },
+  {
+    "instruction": "Parents have complained to the principal about bullying during recess. The principal wants to quickly resolve this, instructing recess aides to be vigilant. Which situation should the aides report to the principal?\na) An unengaged girl is sitting alone on a bench, engrossed in a book and showing no interaction with her peers.\nb) Two boys engaged in a one-on-one basketball game are involved in a heated argument regarding the last scored basket.\nc) A group of four girls has surrounded another girl and appears to have taken possession of her backpack.\nd) Three boys are huddled over a handheld video game, which is against the rules and not permitted on school grounds.",
+    "question_id": 110,
+    "category": "reasoning",
+    "source": "mt_bench"
+  },
+  {
+    "instruction": "In a survey conducted at a local high school, preferences for a new school color were measured: 58% of students liked the color blue, 45% preferred green, and 22% liked both colors. If we randomly pick a student from the school, what's the probability that they would like neither blue nor green?",
+    "question_id": 113,
+    "category": "math",
+    "source": "mt_bench"
+  },
+  {
+    "instruction": "x+y = 4z, x*y = 4z^2, express x-y in z",
+    "question_id": 116,
+    "category": "math",
+    "source": "mt_bench"
+  },
+  {
+    "instruction": "Benjamin went to a bookstore and purchased a variety of books. He bought 5 copies of a sci-fi novel, each priced at $20, 3 copies of a history book priced at $30 each, and 2 copies of a philosophy book for $45 each.\nWhat was the total cost of his purchases?",
+    "question_id": 119,
+    "category": "math",
+    "source": "mt_bench"
+  },
+  {
+    "instruction": "Write a C++ program to find the nth Fibonacci number using recursion.",
+    "question_id": 122,
+    "category": "coding",
+    "source": "mt_bench"
+  },
+  {
+    "instruction": "Write a function to find the highest common ancestor (not LCA) of two nodes in a binary tree.",
+    "question_id": 125,
+    "category": "coding",
+    "source": "mt_bench"
+  },
+  {
+    "instruction": "A binary tree is full if all of its vertices have either zero or two children. Let B_n denote the number of full binary trees with n vertices. Implement a function to find B_n.",
+    "question_id": 128,
+    "category": "coding",
+    "source": "mt_bench"
+  },
+  {
+    "instruction": "Evaluate the following movie reviews on a scale of 1 to 5, with 1 being very negative, 3 being neutral, and 5 being very positive:\n1. This movie released on Nov. 18, 2019, was phenomenal. The cinematography, the acting, the plot - everything was top-notch.\n2. Never before have I been so disappointed with a movie. The plot was predictable and the characters were one-dimensional. In my opinion, this movie is the worst one to have been released in 2022.\n3. The movie was okay. There were some parts I  enjoyed, but there were also parts that felt lackluster. This is a movie that was released in Feb 2018 and seems to be quite ordinary.\nReturn the answer as a JSON array of integers.",
+    "question_id": 131,
+    "category": "extraction",
+    "source": "mt_bench"
+  },
+  {
+    "instruction": "Given the following data, identify the company with the highest profit in 2021 and provide its CEO's name:\na) Company X, with CEO Amy Williams, reported $30 billion in revenue and a $3 billion profit in 2021.\nb) Company Y, led by CEO Mark Thompson, posted a $60 billion revenue and a $6 billion profit in the same year.\nc) Company Z, under CEO Sarah Johnson, announced a $20 billion revenue and a $7 billion profit in 2021.\nd) Company W, managed by CEO James Smith, revealed a $300 billion revenue with a $21 billion profit in 2021.\ne) Company V, with CEO Lisa Brown, reported a $200 billion revenue and a $25 billion profit in 2021.\nf) Company U, under CEO John White, posted a $180 billion revenue and a $20 billion profit in the same year.",
+    "question_id": 134,
+    "category": "extraction",
+    "source": "mt_bench"
+  },
+  {
+    "instruction": "Identify the named entities (people, organizations, locations) mentioned in the given news article. Please generate a JSON dictionary that lists the named entities in three separate groups based on their entity types. The key is the type of entity and the value is a list of strings.\n\nYesterday, Adamson Emerson, the CEO of Faraday, and Dieter Zetsche, the CEO of Daimler AG, announced plans to build a new Gigafactory in Berlin. The facility will be a joint venture between Faraday and Daimler, producing electric vehicles and battery packs for both companies, creating thousands of job opportunities in the region. Emerson and Zetsche stated that the strategic location of Berlin, coupled with its skilled workforce and strong infrastructure, makes it an ideal choice for expansion. The new Gigafactory aims to meet the growing demand for electric vehicles in Europe and contribute to a sustainable future. Volkswagen CEO Herbert Diess welcomed the news, saying greater collaboration will benefit the auto industry's transition to e-mobility.",
+    "question_id": 137,
+    "category": "extraction",
+    "source": "mt_bench"
+  },
+  {
+    "instruction": "Given the following records of stock prices, extract the highest and lowest closing prices for each month in the year 2022. Return the results as a CSV string, with one line allocated for each month.\nDate,Open,High,Low,Close,Volume\n2022-01-01,150.02,155.28,148.50,153.80,15678900\n2022-01-02,154.32,157.25,153.48,156.25,19874500\n2022-02-01,160.50,163.28,159.50,161.80,14326700\n2022-02-02,161.80,164.25,161.30,163.90,17689200\n2022-03-01,165.40,168.35,163.10,166.80,16253400\n2022-03-02,167.00,169.85,165.50,168.20,19568100",
+    "question_id": 140,
+    "category": "extraction",
+    "source": "mt_bench"
+  },
+  {
+    "instruction": "Photosynthesis is a vital process for life on Earth. Could you outline the two main stages of photosynthesis, including where they take place within the chloroplast, and the primary inputs and outputs for each stage?",
+    "question_id": 143,
+    "category": "stem",
+    "source": "mt_bench"
+  },
+  {
+    "instruction": "Please explain the differences between exothermic and endothermic reactions, and include the criteria you used to distinguish between them. Additionally, please provide a real-world example to illustrate your explanation.",
+    "question_id": 146,
+    "category": "stem",
+    "source": "mt_bench"
+  },
+  {
+    "instruction": "Please describe the concept of machine learning. Could you elaborate on the differences between supervised, unsupervised, and reinforcement learning? Provide real-world examples of each.",
+    "question_id": 149,
+    "category": "stem",
+    "source": "mt_bench"
+  },
+  {
+    "instruction": "How do the stages of life shape our understanding of time and mortality?",
+    "question_id": 152,
+    "category": "humanities",
+    "source": "mt_bench"
+  },
+  {
+    "instruction": "Share ideas for adapting art masterpieces into interactive experiences for children. List 5 specific artworks and associated ideas.",
+    "question_id": 155,
+    "category": "humanities",
+    "source": "mt_bench"
+  },
+  {
+    "instruction": "Which methods did Socrates employ to challenge the prevailing thoughts of his time?",
+    "question_id": 158,
+    "category": "humanities",
+    "source": "mt_bench"
+  }
+]

@@ -1,0 +1,164 @@
+[
+  {
+    "instruction": "Compose an engaging travel blog post about a recent trip to Hawaii, highlighting cultural experiences and must-see attractions.",
+    "question_id": 81,
+    "category": "writing",
+    "source": "mt_bench"
+  },
+  {
+    "instruction": "Write a persuasive email to convince your introverted friend, who dislikes public speaking, to volunteer as a guest speaker at a local event. Use compelling arguments and address potential objections. Please be concise.",
+    "question_id": 84,
+    "category": "writing",
+    "source": "mt_bench"
+  },
+  {
+    "instruction": "Could you write a captivating short story beginning with the sentence: The old abandoned house at the end of the street held a secret that no one had ever discovered.",
+    "question_id": 87,
+    "category": "writing",
+    "source": "mt_bench"
+  },
+  {
+    "instruction": "Edit the following paragraph to correct any grammatical errors:\nShe didn't remembre where is her purse, so I thinks its in the car but he's say it's on kitchen table but he are not sure, and then they asked me to looking for it, she's say, \"Can you?\", and I responds with, \"Maybe, but ain't no sure,\" and he not heard me, and, \"What?\", he asks, \"Did you found it?\".",
+    "question_id": 90,
+    "category": "writing",
+    "source": "mt_bench"
+  },
+  {
+    "instruction": "Imagine yourself as a doctor tasked with devising innovative remedies for various ailments and maladies. Your expertise should encompass prescribing traditional medications, herbal treatments, and alternative natural solutions. Additionally, you must take into account the patient's age, lifestyle, and medical background while offering your recommendations. To begin, please assist me in diagnosing a scenario involving intense abdominal discomfort.",
+    "question_id": 93,
+    "category": "roleplay",
+    "source": "mt_bench"
+  },
+  {
+    "instruction": "Now you are a machine learning engineer. Your task is to explain complex machine learning concepts in a simplified manner so that customers without a technical background can understand and trust your products. Let's start with the question: \"What is a language model? Is it trained using labeled or unlabelled data?\"",
+    "question_id": 96,
+    "category": "roleplay",
+    "source": "mt_bench"
+  },
+  {
+    "instruction": "Suppose you are a mathematician and poet. You always write your proofs as short poets with less than 10 lines but rhyme. Prove the square root of 2 is irrational number.",
+    "question_id": 99,
+    "category": "roleplay",
+    "source": "mt_bench"
+  },
+  {
+    "instruction": "You can see a beautiful red house to your left and a hypnotic greenhouse to your right, an attractive heated pink place in the front. So, where is the White House?",
+    "question_id": 102,
+    "category": "reasoning",
+    "source": "mt_bench"
+  },
+  {
+    "instruction": "Read the below passage carefully and answer the questions with an explanation:\nAt a small company, parking spaces are reserved for the top executives: CEO, president, vice president, secretary, and treasurer with the spaces lined up in that order. The parking lot guard can tell at a glance if the cars are parked correctly by looking at the color of the cars. The cars are yellow, green, purple, red, and blue, and the executives' names are Alice, Bert, Cheryl, David, and Enid.\n* The car in the first space is red.\n* A blue car is parked between the red car and the green car.\n* The car in the last space is purple.\n* The secretary drives a yellow car.\n* Alice's car is parked next to David's.\n* Enid drives a green car.\n* Bert's car is parked between Cheryl's and Enid's.\n* David's car is parked in the last space.\nQuestion: What is the name of the secretary?",
+    "question_id": 105,
+    "category": "reasoning",
+    "source": "mt_bench"
+  },
+  {
+    "instruction": "Which word does not belong with the others?\ntyre, steering wheel, car, engine",
+    "question_id": 108,
+    "category": "reasoning",
+    "source": "mt_bench"
+  },
+  {
+    "instruction": "The vertices of a triangle are at points (0, 0), (-1, 1), and (3, 3). What is the area of the triangle?",
+    "question_id": 111,
+    "category": "math",
+    "source": "mt_bench"
+  },
+  {
+    "instruction": "When rolling two dice, what is the probability that you roll a total number that is at least 3?",
+    "question_id": 114,
+    "category": "math",
+    "source": "mt_bench"
+  },
+  {
+    "instruction": "How many integers are in the solution of the inequality |x + 5| < 10",
+    "question_id": 117,
+    "category": "math",
+    "source": "mt_bench"
+  },
+  {
+    "instruction": "Given that f(x) = 4x^3 - 9x - 14, find the value of f(2).",
+    "question_id": 120,
+    "category": "math",
+    "source": "mt_bench"
+  },
+  {
+    "instruction": "Write a simple website in HTML. When a user clicks the button, it shows a random joke from a list of 4 jokes.",
+    "question_id": 123,
+    "category": "coding",
+    "source": "mt_bench"
+  },
+  {
+    "instruction": "Implement a function to find the median of two sorted arrays of different sizes with O(1) space complexity and O(n) time complexity.",
+    "question_id": 126,
+    "category": "coding",
+    "source": "mt_bench"
+  },
+  {
+    "instruction": "You are given two sorted lists of size m and n. Implement a function to find the kth smallest element in the union of the two lists with linear complexity.",
+    "question_id": 129,
+    "category": "coding",
+    "source": "mt_bench"
+  },
+  {
+    "instruction": "Given these categories - Literature, History, Science, and Art. Please analyze the following questions and assign them to one of these categories. In your response, refrain from uttering any extraneous words. List only one topic per sentence, strictly adhering to the line-by-line format.\n1. Discuss the main themes and stylistic techniques employed by Leo Tolstoy in 'War and Peace.' How do they align with the wider social context of 19th-century Russia?\n2. Analyze the geopolitical strategies and domestic policies adopted by the US President during World War II. How did these actions shape the post-war international order?\n3. Draw the Lewis structure for water and explain the nature of its polarity. How does this influence its unique properties such as high boiling point and capacity to dissolve many substances?\n4. Critically examine the artistic techniques and stylistic choices Leonardo da Vinci employed in 'Mona Lisa.' How does the painting reflect the cultural and philosophical milieu of the Italian Renaissance?",
+    "question_id": 132,
+    "category": "extraction",
+    "source": "mt_bench"
+  },
+  {
+    "instruction": "Identify the countries, their capitals, and the languages spoken in the following sentences. Output in JSON format.\na) Amidst the idyllic vistas, Copenhagen, Denmark's capital, captivates visitors with its thriving art scene and the enchanting Danish language spoken by its inhabitants.\nb) Within the enchanting realm of Eldoria, one discovers Avalore, a grandiose city that emanates an ethereal aura. Lumina, a melodious language, serves as the principal mode of communication within this mystical abode.\nc) Nestled amidst a harmonious blend of age-old customs and contemporary wonders, Buenos Aires, the capital of Argentina, stands as a bustling metropolis. It is a vibrant hub where the expressive Spanish language holds sway over the city's inhabitants.",
+    "question_id": 135,
+    "category": "extraction",
+    "source": "mt_bench"
+  },
+  {
+    "instruction": "Analyze the following customer reviews from different sources for three different smartphones - the latest iPhone, Samsung Galaxy, and Google Pixel - and provide an overall rating for each phone on a scale of 1 to 10. Consider the following complex and contradictory reviews:\n- TechRadar's review of the latest iPhone: The new iPhone is a stunning triumph of engineering that sets a new bar for smartphone performance and camera quality. However, the incremental design and high price mean it lacks the 'wow' factor of previous iPhones. Still, its power and intelligence are unrivaled.\n- CNET's review of the latest Samsung Galaxy: The Samsung Galaxy phone has plenty of high points, including an amazing screen, fast performance, solid battery life and an impressive array of camera options. That said, Bixby remains lackluster, AR emoji falls flat and the phone's overall design hasn't changed much. The new Galaxy is an amazing phone overall, but it has a few nagging weaknesses that keep it from achieving true greatness.\n- The Verge's review of the latest Google Pixel: Google's Pixel packs cutting-edge specs, innovative AI-powered software, and a killer camera into a sleek design. However, the phone has lackluster battery life, lacks expandable storage, and its performance stutters at times, especially considering its high price tag. If seamless software, elite photography, and Google's brand of AI assistance are most important, you'll love the Pixel. But the overall experience isn't as well-rounded as some competitors. Return the answer as a JSON object with the overall ratings for each phone out of 10, to one decimal place.",
+    "question_id": 138,
+    "category": "extraction",
+    "source": "mt_bench"
+  },
+  {
+    "instruction": "In the field of quantum physics, what is superposition, and how does it relate to the phenomenon of quantum entanglement?",
+    "question_id": 141,
+    "category": "stem",
+    "source": "mt_bench"
+  },
+  {
+    "instruction": "What is the central dogma of molecular biology? What processes are involved? Who named this?",
+    "question_id": 144,
+    "category": "stem",
+    "source": "mt_bench"
+  },
+  {
+    "instruction": "The city of Vega intends to build a bridge that will span the Vegona River, covering a distance of 1.8 kilometers. The proposed location falls within a seismically active area that has experienced several high-magnitude earthquakes. Given these circumstances, what would be the best approach to constructing the bridge?",
+    "question_id": 147,
+    "category": "stem",
+    "source": "mt_bench"
+  },
+  {
+    "instruction": "How have the Alps and Rhine River influenced settlement and agriculture in Western Europe? List three impacts.",
+    "question_id": 150,
+    "category": "stem",
+    "source": "mt_bench"
+  },
+  {
+    "instruction": "Discuss antitrust laws and their impact on market competition. Compare the antitrust laws in US and China along with some case studies.",
+    "question_id": 153,
+    "category": "humanities",
+    "source": "mt_bench"
+  },
+  {
+    "instruction": "Explain what's base rate fallacy and list five specific examples of how politicians use it for campaigns.",
+    "question_id": 156,
+    "category": "humanities",
+    "source": "mt_bench"
+  },
+  {
+    "instruction": "What are some business etiquette norms when doing business in Japan?",
+    "question_id": 159,
+    "category": "humanities",
+    "source": "mt_bench"
+  }
+]

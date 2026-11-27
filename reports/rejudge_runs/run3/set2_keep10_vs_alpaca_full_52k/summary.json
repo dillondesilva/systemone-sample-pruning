@@ -1,0 +1,270 @@
+{
+  "experiments": [
+    {
+      "status": "completed",
+      "metrics": {
+        "train_runtime": 3824.8853,
+        "train_samples_per_second": 6.373,
+        "train_steps_per_second": 0.199,
+        "total_flos": 1.1953138602949018e+17,
+        "train_loss": 0.5523990095443926,
+        "entropy": 0.4776647898458665,
+        "mean_token_accuracy": 0.8687424852002051,
+        "num_tokens": 2568378.0,
+        "epoch": 3.0,
+        "warmup_steps": 22,
+        "total_steps_est": 759
+      },
+      "output_dir": "/vol/alpagasus-jev/checkpoints/sft-set2-keep10",
+      "experiment_id": "sft-set2-keep10",
+      "wandb_project": "alpagasus-jev-sft",
+      "n_examples": 8125,
+      "plan": {
+        "variant": "set2_keep10",
+        "experiment_id": "sft-set2-keep10",
+        "smoke": false,
+        "data_path": "/vol/alpagasus-jev/alpaca52k-d1-stackrank/set2_keep10/kept_high_quality.json",
+        "model_name_or_path": "NousResearch/Llama-2-7b-hf",
+        "output_dir": "/vol/alpagasus-jev/checkpoints/sft-set2-keep10",
+        "hyperparameters": {
+          "num_train_epochs": 3,
+          "per_device_train_batch_size": 2,
+          "gradient_accumulation_steps": 16,
+          "learning_rate": 0.0003,
+          "weight_decay": 0.0,
+          "warmup_ratio": 0.03,
+          "max_seq_length": 512,
+          "bf16": true,
+          "logging_steps": 10,
+          "save_steps": 500,
+          "lora_r": 16,
+          "lora_alpha": 32,
+          "lora_dropout": 0.05,
+          "lora_target_modules": [
+            "q_proj",
+            "k_proj",
+            "v_proj",
+            "o_proj"
+          ]
+        },
+        "wandb": {
+          "project": "alpagasus-jev-sft",
+          "name": "sft-set2-keep10",
+          "tags": [
+            "sft-set2-keep10",
+            "set2_keep10",
+            "llama2-7b",
+            "lora",
+            "lr3e-4",
+            "alpagasus-jev"
+          ],
+          "config": {
+            "experiment_id": "sft-set2-keep10",
+            "split_name": "set2_keep10",
+            "n_examples": 8125,
+            "base_model": "NousResearch/Llama-2-7b-hf",
+            "num_train_epochs": 3,
+            "per_device_train_batch_size": 2,
+            "gradient_accumulation_steps": 16,
+            "learning_rate": 0.0003,
+            "weight_decay": 0.0,
+            "warmup_ratio": 0.03,
+            "max_seq_length": 512,
+            "bf16": true,
+            "logging_steps": 10,
+            "save_steps": 500,
+            "lora_r": 16,
+            "lora_alpha": 32,
+            "lora_dropout": 0.05,
+            "lora_target_modules": [
+              "q_proj",
+              "k_proj",
+              "v_proj",
+              "o_proj"
+            ]
+          }
+        },
+        "notes": "Shared LoRA SFT recipe (lr=3e-4, Llama-2-7B). Only the training split changes between experiments."
+      },
+      "spec": {
+        "experiment_id": "sft-set2-keep10",
+        "split_name": "set2_keep10",
+        "source": "volume",
+        "volume_split": "set2_keep10"
+      }
+    },
+    {
+      "status": "completed",
+      "metrics": {
+        "train_runtime": 14229.564,
+        "train_samples_per_second": 9.84,
+        "train_steps_per_second": 0.308,
+        "total_flos": 1.0633559680388628e+18,
+        "train_loss": 0.7196618710113148,
+        "entropy": 0.6441941477556145,
+        "mean_token_accuracy": 0.8236294932070032,
+        "num_tokens": 19484059.0,
+        "epoch": 3.0,
+        "warmup_steps": 146,
+        "total_steps_est": 4875
+      },
+      "output_dir": "/vol/alpagasus-jev/checkpoints/sft-alpaca-full-52k",
+      "experiment_id": "sft-alpaca-full-52k",
+      "wandb_project": "alpagasus-jev-sft",
+      "n_examples": 52002,
+      "plan": {
+        "variant": "alpaca_full_52k",
+        "experiment_id": "sft-alpaca-full-52k",
+        "smoke": false,
+        "data_path": "/vol/alpagasus-jev/datasets/alpaca_full_52k.json",
+        "model_name_or_path": "NousResearch/Llama-2-7b-hf",
+        "output_dir": "/vol/alpagasus-jev/checkpoints/sft-alpaca-full-52k",
+        "hyperparameters": {
+          "num_train_epochs": 3,
+          "per_device_train_batch_size": 2,
+          "gradient_accumulation_steps": 16,
+          "learning_rate": 0.0003,
+          "weight_decay": 0.0,
+          "warmup_ratio": 0.03,
+          "max_seq_length": 512,
+          "bf16": true,
+          "logging_steps": 10,
+          "save_steps": 500,
+          "lora_r": 16,
+          "lora_alpha": 32,
+          "lora_dropout": 0.05,
+          "lora_target_modules": [
+            "q_proj",
+            "k_proj",
+            "v_proj",
+            "o_proj"
+          ]
+        },
+        "wandb": {
+          "project": "alpagasus-jev-sft",
+          "name": "sft-alpaca-full-52k",
+          "tags": [
+            "sft-alpaca-full-52k",
+            "alpaca_full_52k",
+            "llama2-7b",
+            "lora",
+            "lr3e-4",
+            "alpagasus-jev"
+          ],
+          "config": {
+            "experiment_id": "sft-alpaca-full-52k",
+            "split_name": "alpaca_full_52k",
+            "n_examples": 52002,
+            "base_model": "NousResearch/Llama-2-7b-hf",
+            "num_train_epochs": 3,
+            "per_device_train_batch_size": 2,
+            "gradient_accumulation_steps": 16,
+            "learning_rate": 0.0003,
+            "weight_decay": 0.0,
+            "warmup_ratio": 0.03,
+            "max_seq_length": 512,
+            "bf16": true,
+            "logging_steps": 10,
+            "save_steps": 500,
+            "lora_r": 16,
+            "lora_alpha": 32,
+            "lora_dropout": 0.05,
+            "lora_target_modules": [
+              "q_proj",
+              "k_proj",
+              "v_proj",
+              "o_proj"
+            ]
+          }
+        },
+        "notes": "Shared LoRA SFT recipe (lr=3e-4, Llama-2-7B). Only the training split changes between experiments."
+      },
+      "spec": {
+        "experiment_id": "sft-alpaca-full-52k",
+        "split_name": "alpaca_full_52k",
+        "source": "alpaca_cache"
+      }
+    }
+  ],
+  "label_a": "sft-set2-keep10",
+  "label_b": "sft-alpaca-full-52k",
+  "suites": [
+    {
+      "suite": "vicuna",
+      "wins": {
+        "sft-set2-keep10": 27,
+        "sft-alpaca-full-52k": 28,
+        "tie": 25
+      },
+      "winning_score": {
+        "sft-set2-keep10": 0.9875,
+        "sft-alpaca-full-52k": 1.0125
+      },
+      "n": 80
+    },
+    {
+      "suite": "koala",
+      "wins": {
+        "sft-set2-keep10": 11,
+        "sft-alpaca-full-52k": 8,
+        "tie": 8
+      },
+      "winning_score": {
+        "sft-set2-keep10": 1.1111111111111112,
+        "sft-alpaca-full-52k": 0.8888888888888888
+      },
+      "n": 27
+    },
+    {
+      "suite": "self-instruct",
+      "wins": {
+        "sft-set2-keep10": 10,
+        "sft-alpaca-full-52k": 10,
+        "tie": 7
+      },
+      "winning_score": {
+        "sft-set2-keep10": 1.0,
+        "sft-alpaca-full-52k": 1.0
+      },
+      "n": 27
+    },
+    {
+      "suite": "wizardlm",
+      "wins": {
+        "sft-set2-keep10": 6,
+        "sft-alpaca-full-52k": 8,
+        "tie": 12
+      },
+      "winning_score": {
+        "sft-set2-keep10": 0.9230769230769231,
+        "sft-alpaca-full-52k": 1.0769230769230769
+      },
+      "n": 26
+    }
+  ],
+  "aggregate": {
+    "wins": {
+      "sft-set2-keep10": 54,
+      "sft-alpaca-full-52k": 54,
+      "tie": 52
+    },
+    "n": 160,
+    "winning_score": {
+      "sft-set2-keep10": 1.0,
+      "sft-alpaca-full-52k": 1.0
+    }
+  },
+  "config": {
+    "judge_model": "gpt-4o",
+    "judge_backend": "openai",
+    "position_swap": true,
+    "base_model": "NousResearch/Llama-2-7b-hf",
+    "eval_suites": {
+      "vicuna": "FastChat Vicuna bench (80, pinned)",
+      "koala/self-instruct/wizardlm": "MT-bench first turns partitioned (pinned)"
+    },
+    "judge_temperature": 0.7,
+    "run_id": 3,
+    "source_generations": "reports/_generations"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "label_a": "sft-set2-keep10",
+  "label_b": "sft-alpaca-full-52k",
+  "suites": [
+    {
+      "suite": "koala_alpagasus",
+      "wins": {
+        "sft-set2-keep10": 57,
+        "sft-alpaca-full-52k": 64,
+        "tie": 59
+      },
+      "winning_score": {
+        "sft-set2-keep10": 0.9611111111111111,
+        "sft-alpaca-full-52k": 1.038888888888889
+      },
+      "n": 180
+    },
+    {
+      "suite": "wizardlm_alpagasus",
+      "wins": {
+        "sft-set2-keep10": 78,
+        "sft-alpaca-full-52k": 62,
+        "tie": 78
+      },
+      "winning_score": {
+        "sft-set2-keep10": 1.073394495412844,
+        "sft-alpaca-full-52k": 0.926605504587156
+      },
+      "n": 218
+    }
+  ],
+  "aggregate": {
+    "wins": {
+      "sft-set2-keep10": 135,
+      "sft-alpaca-full-52k": 126,
+      "tie": 137
+    },
+    "n": 398,
+    "winning_score": {
+      "sft-set2-keep10": 1.0226130653266332,
+      "sft-alpaca-full-52k": 0.9773869346733668
+    }
+  },
+  "config": {
+    "judge_model": "gpt-4o",
+    "judge_backend": "openai",
+    "position_swap": true,
+    "base_model": "NousResearch/Llama-2-7b-hf",
+    "judge_temperature": 0.0,
+    "source_generations": "reports/_generations_paper",
+    "eval_suites": {
+      "koala_alpagasus": "AlpaGasus paper Koala-180",
+      "wizardlm_alpagasus": "AlpaGasus paper WizardLM-218"
+    }
+  }
+}

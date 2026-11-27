@@ -1,0 +1,38 @@
+run_name: smoke
+output_dir: data/outputs
+create_random_control: true
+
+jev:
+  backend: mock
+  model: typesafe/jev-1.13
+  ollama_model: d1-omni
+  selection_mode: stack_rank
+  batch_size: 64
+  keep_per_batch: 16
+  threshold: 0.5
+  concurrency: 4
+  dimension: accuracy
+
+data:
+  dataset: tatsu-lab/alpaca
+  split: train
+  limit: 64
+  seed: 42
+  fixture_path: data/fixtures/alpaca_sample.json
+
+train:
+  model_name_or_path: meta-llama/Llama-2-7b-hf
+  smoke_model_name_or_path: sshleifer/tiny-gpt2
+  num_train_epochs: 1
+  per_device_train_batch_size: 1
+  gradient_accumulation_steps: 1
+  learning_rate: 2.0e-5
+  output_dir: data/outputs/checkpoints
+
+eval:
+  judge_model: openai/gpt-4o
+  suites:
+    - vicuna
+    - koala
+    - self-instruct
+    - wizardlm

@@ -1,0 +1,162 @@
+{
+  "k": 4,
+  "runs": {},
+  "pairs": {
+    "set4_keep32_vs_alpaca_full_52k": {
+      "label_a": "sft-set4-keep32",
+      "label_b": "sft-alpaca-full-52k",
+      "display_a": "Keep-32 (26k)",
+      "display_b": "Full Alpaca (52k)",
+      "score_a_mean": 1.0796875,
+      "score_a_std": 0.015625000000000045,
+      "score_b_mean": 0.9203125,
+      "score_b_std": 0.015624999999999997,
+      "wins_a_mean": 59.75,
+      "wins_b_mean": 47,
+      "ties_mean": 53.25,
+      "leader": "Keep-32 (26k)",
+      "per_run": {
+        "1": {
+          "score_a": 1.0625,
+          "score_b": 0.9375,
+          "wins": [
+            55,
+            45,
+            60
+          ]
+        },
+        "2": {
+          "score_a": 1.075,
+          "score_b": 0.925,
+          "wins": [
+            60,
+            48,
+            52
+          ]
+        },
+        "3": {
+          "score_a": 1.08125,
+          "score_b": 0.91875,
+          "wins": [
+            61,
+            48,
+            51
+          ]
+        },
+        "4": {
+          "score_a": 1.1,
+          "score_b": 0.9,
+          "wins": [
+            63,
+            47,
+            50
+          ]
+        }
+      }
+    },
+    "set2_keep10_vs_alpaca_full_52k": {
+      "label_a": "sft-set2-keep10",
+      "label_b": "sft-alpaca-full-52k",
+      "display_a": "Keep-10 (8.1k)",
+      "display_b": "Full Alpaca (52k)",
+      "score_a_mean": 0.98125,
+      "score_a_std": 0.015309310892394854,
+      "score_b_mean": 1.01875,
+      "score_b_std": 0.015309310892394899,
+      "wins_a_mean": 51.75,
+      "wins_b_mean": 54.75,
+      "ties_mean": 53.5,
+      "leader": "Full Alpaca (52k)",
+      "per_run": {
+        "1": {
+          "score_a": 0.98125,
+          "score_b": 1.01875,
+          "wins": [
+            51,
+            54,
+            55
+          ]
+        },
+        "2": {
+          "score_a": 0.9625,
+          "score_b": 1.0375,
+          "wins": [
+            51,
+            57,
+            52
+          ]
+        },
+        "3": {
+          "score_a": 1.0,
+          "score_b": 1.0,
+          "wins": [
+            54,
+            54,
+            52
+          ]
+        },
+        "4": {
+          "score_a": 0.98125,
+          "score_b": 1.01875,
+          "wins": [
+            51,
+            54,
+            55
+          ]
+        }
+      }
+    },
+    "set2_keep10_vs_set4_keep32": {
+      "label_a": "sft-set2-keep10",
+      "label_b": "sft-set4-keep32",
+      "display_a": "Keep-10 (8.1k)",
+      "display_b": "Keep-32 (26k)",
+      "score_a_mean": 0.9984375,
+      "score_a_std": 0.02065023708499897,
+      "score_b_mean": 1.0015625,
+      "score_b_std": 0.02065023708499893,
+      "wins_a_mean": 51,
+      "wins_b_mean": 51.25,
+      "ties_mean": 57.75,
+      "leader": "Keep-32 (26k)",
+      "per_run": {
+        "1": {
+          "score_a": 0.975,
+          "score_b": 1.025,
+          "wins": [
+            46,
+            50,
+            64
+          ]
+        },
+        "2": {
+          "score_a": 1.01875,
+          "score_b": 0.98125,
+          "wins": [
+            52,
+            49,
+            59
+          ]
+        },
+        "3": {
+          "score_a": 0.9875,
+          "score_b": 1.0125,
+          "wins": [
+            53,
+            55,
+            52
+          ]
+        },
+        "4": {
+          "score_a": 1.0125,
+          "score_b": 0.9875,
+          "wins": [
+            53,
+            51,
+            56
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,270 @@
+{
+  "experiments": [
+    {
+      "status": "completed",
+      "metrics": {
+        "train_runtime": 13162.6988,
+        "train_samples_per_second": 4.711,
+        "train_steps_per_second": 0.147,
+        "total_flos": 4.949034220708086e+17,
+        "train_loss": 0.6553212943428752,
+        "entropy": 0.595027373654999,
+        "mean_token_accuracy": 0.8390440732023142,
+        "num_tokens": 8101481.0,
+        "epoch": 3.0,
+        "warmup_steps": 73,
+        "total_steps_est": 2436
+      },
+      "output_dir": "/vol/alpagasus-jev/checkpoints/sft-set4-keep32",
+      "experiment_id": "sft-set4-keep32",
+      "wandb_project": "alpagasus-jev-sft",
+      "n_examples": 26001,
+      "plan": {
+        "variant": "set4_keep32",
+        "experiment_id": "sft-set4-keep32",
+        "smoke": false,
+        "data_path": "/vol/alpagasus-jev/alpaca52k-d1-stackrank/set4_keep32/kept_high_quality.json",
+        "model_name_or_path": "NousResearch/Llama-2-7b-hf",
+        "output_dir": "/vol/alpagasus-jev/checkpoints/sft-set4-keep32",
+        "hyperparameters": {
+          "num_train_epochs": 3,
+          "per_device_train_batch_size": 2,
+          "gradient_accumulation_steps": 16,
+          "learning_rate": 0.0003,
+          "weight_decay": 0.0,
+          "warmup_ratio": 0.03,
+          "max_seq_length": 512,
+          "bf16": true,
+          "logging_steps": 10,
+          "save_steps": 500,
+          "lora_r": 16,
+          "lora_alpha": 32,
+          "lora_dropout": 0.05,
+          "lora_target_modules": [
+            "q_proj",
+            "k_proj",
+            "v_proj",
+            "o_proj"
+          ]
+        },
+        "wandb": {
+          "project": "alpagasus-jev-sft",
+          "name": "sft-set4-keep32",
+          "tags": [
+            "sft-set4-keep32",
+            "set4_keep32",
+            "llama2-7b",
+            "lora",
+            "lr3e-4",
+            "alpagasus-jev"
+          ],
+          "config": {
+            "experiment_id": "sft-set4-keep32",
+            "split_name": "set4_keep32",
+            "n_examples": 26001,
+            "base_model": "NousResearch/Llama-2-7b-hf",
+            "num_train_epochs": 3,
+            "per_device_train_batch_size": 2,
+            "gradient_accumulation_steps": 16,
+            "learning_rate": 0.0003,
+            "weight_decay": 0.0,
+            "warmup_ratio": 0.03,
+            "max_seq_length": 512,
+            "bf16": true,
+            "logging_steps": 10,
+            "save_steps": 500,
+            "lora_r": 16,
+            "lora_alpha": 32,
+            "lora_dropout": 0.05,
+            "lora_target_modules": [
+              "q_proj",
+              "k_proj",
+              "v_proj",
+              "o_proj"
+            ]
+          }
+        },
+        "notes": "Shared LoRA SFT recipe (lr=3e-4, Llama-2-7B). Only the training split changes between experiments."
+      },
+      "spec": {
+        "experiment_id": "sft-set4-keep32",
+        "split_name": "set4_keep32",
+        "source": "volume",
+        "volume_split": "set4_keep32"
+      }
+    },
+    {
+      "status": "completed",
+      "metrics": {
+        "train_runtime": 14229.564,
+        "train_samples_per_second": 9.84,
+        "train_steps_per_second": 0.308,
+        "total_flos": 1.0633559680388628e+18,
+        "train_loss": 0.7196618710113148,
+        "entropy": 0.6441941477556145,
+        "mean_token_accuracy": 0.8236294932070032,
+        "num_tokens": 19484059.0,
+        "epoch": 3.0,
+        "warmup_steps": 146,
+        "total_steps_est": 4875
+      },
+      "output_dir": "/vol/alpagasus-jev/checkpoints/sft-alpaca-full-52k",
+      "experiment_id": "sft-alpaca-full-52k",
+      "wandb_project": "alpagasus-jev-sft",
+      "n_examples": 52002,
+      "plan": {
+        "variant": "alpaca_full_52k",
+        "experiment_id": "sft-alpaca-full-52k",
+        "smoke": false,
+        "data_path": "/vol/alpagasus-jev/datasets/alpaca_full_52k.json",
+        "model_name_or_path": "NousResearch/Llama-2-7b-hf",
+        "output_dir": "/vol/alpagasus-jev/checkpoints/sft-alpaca-full-52k",
+        "hyperparameters": {
+          "num_train_epochs": 3,
+          "per_device_train_batch_size": 2,
+          "gradient_accumulation_steps": 16,
+          "learning_rate": 0.0003,
+          "weight_decay": 0.0,
+          "warmup_ratio": 0.03,
+          "max_seq_length": 512,
+          "bf16": true,
+          "logging_steps": 10,
+          "save_steps": 500,
+          "lora_r": 16,
+          "lora_alpha": 32,
+          "lora_dropout": 0.05,
+          "lora_target_modules": [
+            "q_proj",
+            "k_proj",
+            "v_proj",
+            "o_proj"
+          ]
+        },
+        "wandb": {
+          "project": "alpagasus-jev-sft",
+          "name": "sft-alpaca-full-52k",
+          "tags": [
+            "sft-alpaca-full-52k",
+            "alpaca_full_52k",
+            "llama2-7b",
+            "lora",
+            "lr3e-4",
+            "alpagasus-jev"
+          ],
+          "config": {
+            "experiment_id": "sft-alpaca-full-52k",
+            "split_name": "alpaca_full_52k",
+            "n_examples": 52002,
+            "base_model": "NousResearch/Llama-2-7b-hf",
+            "num_train_epochs": 3,
+            "per_device_train_batch_size": 2,
+            "gradient_accumulation_steps": 16,
+            "learning_rate": 0.0003,
+            "weight_decay": 0.0,
+            "warmup_ratio": 0.03,
+            "max_seq_length": 512,
+            "bf16": true,
+            "logging_steps": 10,
+            "save_steps": 500,
+            "lora_r": 16,
+            "lora_alpha": 32,
+            "lora_dropout": 0.05,
+            "lora_target_modules": [
+              "q_proj",
+              "k_proj",
+              "v_proj",
+              "o_proj"
+            ]
+          }
+        },
+        "notes": "Shared LoRA SFT recipe (lr=3e-4, Llama-2-7B). Only the training split changes between experiments."
+      },
+      "spec": {
+        "experiment_id": "sft-alpaca-full-52k",
+        "split_name": "alpaca_full_52k",
+        "source": "alpaca_cache"
+      }
+    }
+  ],
+  "label_a": "sft-set4-keep32",
+  "label_b": "sft-alpaca-full-52k",
+  "suites": [
+    {
+      "suite": "vicuna",
+      "wins": {
+        "sft-set4-keep32": 24,
+        "sft-alpaca-full-52k": 21,
+        "tie": 35
+      },
+      "winning_score": {
+        "sft-set4-keep32": 1.0375,
+        "sft-alpaca-full-52k": 0.9625
+      },
+      "n": 80
+    },
+    {
+      "suite": "koala",
+      "wins": {
+        "sft-set4-keep32": 11,
+        "sft-alpaca-full-52k": 10,
+        "tie": 6
+      },
+      "winning_score": {
+        "sft-set4-keep32": 1.037037037037037,
+        "sft-alpaca-full-52k": 0.962962962962963
+      },
+      "n": 27
+    },
+    {
+      "suite": "self-instruct",
+      "wins": {
+        "sft-set4-keep32": 12,
+        "sft-alpaca-full-52k": 7,
+        "tie": 8
+      },
+      "winning_score": {
+        "sft-set4-keep32": 1.1851851851851851,
+        "sft-alpaca-full-52k": 0.8148148148148149
+      },
+      "n": 27
+    },
+    {
+      "suite": "wizardlm",
+      "wins": {
+        "sft-set4-keep32": 8,
+        "sft-alpaca-full-52k": 7,
+        "tie": 11
+      },
+      "winning_score": {
+        "sft-set4-keep32": 1.0384615384615385,
+        "sft-alpaca-full-52k": 0.9615384615384616
+      },
+      "n": 26
+    }
+  ],
+  "aggregate": {
+    "wins": {
+      "sft-set4-keep32": 55,
+      "sft-alpaca-full-52k": 45,
+      "tie": 60
+    },
+    "n": 160,
+    "winning_score": {
+      "sft-set4-keep32": 1.0625,
+      "sft-alpaca-full-52k": 0.9375
+    }
+  },
+  "config": {
+    "judge_model": "gpt-4o",
+    "judge_backend": "openai",
+    "position_swap": true,
+    "base_model": "NousResearch/Llama-2-7b-hf",
+    "eval_suites": {
+      "vicuna": "FastChat Vicuna bench (80, pinned)",
+      "koala/self-instruct/wizardlm": "MT-bench first turns partitioned (pinned)"
+    },
+    "run_id": 1,
+    "judge_temperature": 0.0,
+    "note": "preliminary run (generation + judge)"
+  }
+}
