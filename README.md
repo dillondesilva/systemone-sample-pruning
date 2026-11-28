@@ -1,6 +1,8 @@
-# AlpaGasus × JEV (System One Sample Pruning)
+# AlpaGasus × d1 (System One Sample Pruning)
 
-Data-curation experiment reproducing the **AlpaGasus** (Chen et al., ICLR 2024) instruction-filtering loop on Alpaca-52k, replacing generative LLM scoring (ChatGPT 0–5 ratings) with a **System One decision model** (`noul` utility probabilities via Liquid AI `d1` / TypeSafe JEV) and **stack-rank batch pruning**.
+Data-curation experiment reproducing the **AlpaGasus** (Chen et al., ICLR 2024) instruction-filtering loop on Alpaca-52k, replacing generative LLM scoring (ChatGPT 0–5 ratings) with **Liquid AI `d1`** (a 3B System One decision model) and **stack-rank batch pruning**.
+
+The numbers in this README are from `d1` via Ollama `/v1/systemone`. The Python package is still named `alpagasus_jev` because the same client can call a TypeSafe JEV decisions endpoint; that backend was not used for the Alpaca-52k run.
 
 ---
 
@@ -10,7 +12,7 @@ Data-curation experiment reproducing the **AlpaGasus** (Chen et al., ICLR 2024) 
 
 AlpaGasus showed that fine-tuning on a small, quality-filtered subset of Alpaca can outperform training on all 52,002 examples. Scoring an entire corpus with a generative LLM, however, pays for output tokens (and, on reasoning models, hidden chain-of-thought) on every candidate example.
 
-System One decision models (exposed via `/v1/systemone` on Ollama or `/api/alpha/decisions` on OpenRouter) take a structured `state` and typed questions and return calibrated probabilities directly—without generating prose. Here we ask one binary `noul` question per example, mirroring AlpaGasus's accuracy axis (`prompts/jev_accuracy_noul.json`):
+`d1` takes a structured `state` and a typed question and returns a calibrated probability directly, without generating prose. The Alpaca-52k run asked one binary `noul` question per example, mirroring AlpaGasus's accuracy axis (`prompts/jev_accuracy_noul.json`):
 
 - **State**: `{instruction, input, response}`
 - **Question (`noul`)**: *"Is this AI assistant response high-quality with respect to accuracy for the given instruction and input?"*
@@ -171,61 +173,83 @@ Alpaca-52k averages ~157 `cl100k` tokens per scoring request (state + `noul` rub
 
 ## Reproducing
 
-### Local quick start
+Run the stages in order. Each `modal run --detach` returns as soon as the job is queued. Wait until that Modal app finishes before starting the next stage (`modal app list`, or the dashboard). Curation writes the volume that training reads. Training writes the adapters that judging reads.
+
+### Once
+
+```bash
+uv sync --extra modal
+modal token new
+
+# Training logs. The secret must contain WANDB_API_KEY.
+modal secret create wandb-api-key WANDB_API_KEY="$WANDB_API_KEY"
+
+# Pairwise judge. The secret must contain OPENAI_API_KEY.
+modal secret create openai-api-key OPENAI_API_KEY="$OPENAI_API_KEY"
+```
+
+Offline check that the stack-rank code runs, with a mock scorer and no GPU:
 
 ```bash
 uv sync
-
-# Offline smoke test (mock scorer, 80-example local fixture)
 uv run alpagasus-jev --config configs/smoke.yaml smoke --limit 64
 ```
 
-### Scoring backends
+### Modal: the experiment that produced these results
 
-| Backend | When to use | Config |
-|---|---|---|
-| `openrouter` | Hosted TypeSafe JEV / Liquid `d1` Decisions API | `OPENROUTER_API_KEY` + `backend: openrouter` |
-| `ollama` | Local decision model via `/v1/systemone` (`d1`, `d1-omni`) | `ollama pull d1` |
-| `mock` | Offline heuristic fallback | `backend: mock` or `--force-mock` |
-| `auto` | Prefer OpenRouter → Ollama → mock | default |
+`d1` is pulled inside the curation containers. Scoring uses Ollama `/v1/systemone` on T4s. Fine-tunes use A100-80GB. Judging uses the OpenAI API.
 
-Local single-split or multi-keep curation:
+```bash
+# 1. Score Alpaca-52k with d1 and write the keep-8/10/16/32 splits.
+#    Volume: alpagasus-jev-data → /vol/alpagasus-jev/alpaca52k-d1-stackrank/
+modal run --detach modal_apps/curate.py \
+  --model d1 --batch-size 64 --keep-sizes 8,10,16,32 \
+  --shard-batches 20 --max-containers 40
+
+# 2. After curation finishes: train the 15% subset and AlpaGasus-9k, then judge them.
+#    Models: sft-set2-keep10, sft-alpagasus-9k
+#    Judge: Vicuna-80 + MT-Bench slices (N = 160), one pass at temperature 0
+modal run --detach modal_apps/experiments.py
+
+# 3. After step 2's training is done: train the 50% subset and full Alpaca.
+#    Models: sft-set4-keep32, sft-alpaca-full-52k
+#    This launch does not judge.
+modal run --detach modal_apps/experiments.py --extra-sft-only
+
+# 4. After step 3 finishes: one pairwise pass among 15%, 50%, and full Alpaca.
+#    Same 160-prompt suites, temperature 0
+modal run --detach modal_apps/experiments.py --extra-eval-only
+
+# 5. After step 3 finishes: Koala-180 + WizardLM-218 (N = 398), one pass at temperature 0
+modal run --detach modal_apps/experiments.py --paper-eval-only
+```
+
+Steps 4 and 5 both read the adapters from step 3. They can run at the same time. Step 4 does not have to finish before step 5.
+
+Optional extra judge passes on the cached 160-prompt generations (temperature 0.7). These measure judge variance. They are not required to reproduce the single-pass tables.
+
+```bash
+modal run --detach modal_apps/experiments.py --rejudge-runs 2,3,4 --judge-temperature 0.7
+```
+
+### Local scoring only
+
+This scores the full 52,002 rows on the machine running Ollama. It does not train or judge. Expect many hours on one GPU.
 
 ```bash
 ollama pull d1
 ./scripts/run_alpaca52k_d1_curate.sh
-# or:
+```
+
+Same command without the shell wrapper:
+
+```bash
 uv run alpagasus-jev --config configs/alpaca52k_d1.yaml curate-multi \
   --output-dir data/outputs/alpaca52k-d1-stackrank \
   --ollama-model d1 --batch-size 64 --keep-sizes 8,10,16,32
 ```
 
-### Modal workflows (curation, SFT, judging)
-
-```bash
-uv sync --extra modal
-modal token new   # once
-
-# 1. Parallel curation on Modal T4s → volume `alpagasus-jev-data`
-modal run --detach modal_apps/curate.py \
-  --model d1 --batch-size 64 --keep-sizes 8,10,16,32 \
-  --shard-batches 20 --max-containers 40
-
-# 2. SFT + pairwise judge (Keep-10 vs AlpaGasus-9k)
-modal run --detach modal_apps/experiments.py
-
-# 3. Extra SFT baselines (Keep-32 + Full Alpaca) and pairwise matrix
-modal run --detach modal_apps/experiments.py --extra-sft-only
-modal run --detach modal_apps/experiments.py --extra-eval-only
-
-# 4. Parallel cache-based re-judging (CPU-only, no regeneration)
-modal run --detach modal_apps/experiments.py --rejudge-runs 2,3,4 --judge-temperature 0.7
-
-# 5. Full AlpaGasus paper suites (Koala-180 + WizardLM-218)
-modal run --detach modal_apps/experiments.py --paper-eval-only
-# Local fallback when generations are cached under /tmp/paper_gens/:
-PYTHONPATH=src python3 scripts/judge_paper_suites_local.py
-```
+The client can also send the same `noul` question to a hosted decisions API (`backend: openrouter`, `OPENROUTER_API_KEY`) or a mock scorer (`backend: mock`). Those paths were not used for the reported `d1` scores.
 
 ---
 
@@ -236,7 +260,7 @@ configs/               experiment YAML presets
 prompts/               JEV `noul` accuracy rubric
 data/eval_suites/      pinned Vicuna-80, MT-Bench slices, Koala-180, WizardLM-218
 data/fixtures/         small Alpaca-format sample for offline smoke
-src/alpagasus_jev/     JEV/Ollama client, stack-rank curator, SFT recipe/runner, pairwise judge
+src/alpagasus_jev/     d1/Ollama client, stack-rank curator, SFT recipe/runner, pairwise judge
 modal_apps/            Modal parallel curation (`curate.py`) + SFT/eval orchestration (`experiments.py`)
 scripts/               shell runners, local paper-suite judge, one-page PDF/PNG builders
 reports/               judge summaries, k=4 aggregate, paper-suite overview, and PDF/PNG one-pagers
